@@ -1,0 +1,46 @@
+fastapi
+uvicorn
+openai==2.14.0
+aiohttp
+requests
+python-dotenv
+gensim
+scikit-learn
+pandas
+numpy
+nltk
+spacy
+httpx
+anthropic==0.75.0
+google-genai==1.56.0
+google-api-core==2.28.1
+#-----------------------------------------# Libraries for pdf to csv conversion and ocr#-----------------------------------------
+camelot-py
+python-multipart
+pytesseract
+pdf2image
+Pillow
+PyPDF2
+ocrmypdf
+pdfplumber
+#-----------------------------------------# Libraries for RAG system#-----------------------------------------
+faiss-cpu
+# llama-index
+# llama-index-vector-stores-faiss==0.5.2
+sentence-transformers
+# llama-index-embeddings-huggingface
+#-----------------------------------------# LangChain + FAISS + Gemini RAG (hr_policy1.py)#-----------------------------------------
+langchain==0.3.27
+langchain-core>=0.3.77,<1.0.0
+langchain-community==0.3.27
+# Works with openai 2.x (openai>=1.104.2,<3); requires langchain-core>=0.3.77
+langchain-openai==0.3.34
+
+langchain-google-genai==2.0.9
+
+# python3 -m spacy download en_core_web_sm
+python-docx==1.2.0
+openpyxl
+# fpdf2
+reportlab>=4.0.0
+motor==3.7.1
